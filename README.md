@@ -5,8 +5,9 @@
 
 TaskFlow is a responsive personal task management system that brings the architecture, backend and frontend from Tasks 1–3 together in a single deployment-ready project.
 
-**Live URL:****Live URL:** https://taskflow-swynex.onrender.com
-**Local URL:** http://127.0.0.1:3000 (after setup; not publicly accessible).
+**Live URL:** https://taskflow-swynex.onrender.com
+
+**Local URL:** http://127.0.0.1:3000 (after local setup)
 
 ![TaskFlow desktop dashboard](docs/dashboard.png)
 
