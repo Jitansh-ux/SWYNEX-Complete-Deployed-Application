@@ -1,0 +1,23 @@
+# Free demonstration deployment. Use DB_DRIVER=mongodb and MONGODB_URI
+# for durable cloud storage, or a paid persistent disk for SQLite.
+services:
+  - type: web
+    name: taskflow-swynex
+    runtime: node
+    plan: free
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: HOST
+        value: 0.0.0.0
+      - key: TRUST_PROXY
+        value: "1"
+      - key: DB_DRIVER
+        value: sqlite
+      - key: SQLITE_PATH
+        value: ./data/taskflow.sqlite
+      - key: JWT_SECRET
+        generateValue: true

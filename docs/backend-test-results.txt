@@ -1,0 +1,37 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> taskflow-fullstack@1.1.0 test
+> node --test test/*.test.js
+
+▶ TaskFlow API integration — SQLite
+  ✔ Health endpoint (100.783188ms)
+  ✔ Register accounts without exposing password hashes (1232.922031ms)
+  ✔ Duplicate email returns 409 (16.73574ms)
+  ✔ Invalid registration returns 400 (11.381896ms)
+  ✔ Incorrect password returns 401 (798.290523ms)
+  ✔ Log in and issue session cookies (1097.151099ms)
+  ✔ Unauthorized task request returns 401 (5.86543ms)
+  ✔ Reject mutation without CSRF header (7.409663ms)
+  ✔ Create task and persist 201 (13.094343ms)
+  ✔ Reject missing title, invalid enum, date, and userId injection (11.528652ms)
+  ✔ Read and filter owned tasks (8.255871ms)
+  ✔ Block cross-account reads, updates, and deletes (9.893526ms)
+  ✔ Update task status (3.258023ms)
+  ✔ Task survives backend and database connection restart (17.143669ms)
+  ✔ Delete task and verify 404 (4.046504ms)
+  ✔ Logout clears session cookie (2.64432ms)
+✔ TaskFlow API integration — SQLite (3410.623649ms)
+✔ Production security headers, cookie flags and health checks (869.125272ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5140.314794
+npm notice
+npm notice New major version of npm available! 11.21.3 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

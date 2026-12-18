@@ -1,0 +1,3 @@
+GET / -> 200 (built React application, CSP present)
+GET /api/health -> 200 {"status":"ok","database":"sqlite"}
+Production-mode startup and HTTP smoke checks passed locally.
